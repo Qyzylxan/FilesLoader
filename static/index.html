@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Загрузчик файлов</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Загрузчик файлов</h1>
+        
+        <div id="message" class="message hidden"></div>
+
+        <div class="upload-box">
+            <form id="uploadForm" action="/upload" method="post" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="files">Выберите файлы:</label>
+                    <input type="file" name="files" id="files" multiple required>
+                    <div id="filePreview" class="file-preview"></div>
+                </div>
+                <button type="submit" class="btn">Загрузить файлы</button>
+            </form>
+        </div>
+
+        <div class="file-list">
+            <h2>Загруженные файлы </h2>
+            <div id="fileListContainer">
+                <p>Загрузка файлов...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script/loadFile.js"></script>
+</body>
+</html>
