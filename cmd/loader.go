@@ -19,7 +19,7 @@ func Loader(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	r.ParseMultipartForm(50 << 20) // Макс. размер файла
+	r.ParseMultipartForm(128 << 20) // Макс. размер файла
 
 	// Запись файла
 	file, handler, err := r.FormFile("file")

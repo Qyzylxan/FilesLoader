@@ -1,0 +1,45 @@
+Сервер запущен на :8082
+2025/10/22 21:59:26 Клиент по адресу 192.168.0.78:33426 сделал запрос index.html
+2025/10/22 21:59:27 Клиент по адресу 192.168.0.78:33424 сделал запрос List Of Upload Files
+2025/10/22 21:59:27 Клиент по адресу 192.168.0.78:33424 сделал запрос index.html
+2025/10/22 21:59:59 Клиент по адресу 192.168.0.78:33424 сделал запрос handleUploadFile
+2025/10/22 22:00:07 Клиент по адресу 192.168.0.78:33426 сделал запрос handleUploadFile
+2025/10/22 22:00:16 Клиент по адресу 192.168.0.78:33430 сделал запрос handleUploadFile
+2025/10/22 22:00:30 Клиент по адресу 192.168.0.78:33432 сделал запрос handleUploadFile
+2025/10/22 22:00:36 Клиент по адресу 192.168.0.78:33436 сделал запрос handleUploadFile
+2025/10/22 22:00:42 http: panic serving 192.168.0.78:33430: runtime error: invalid memory address or nil pointer dereference
+goroutine 37 [running]:
+net/http.(*conn).serve.func1()
+        D:/Program Files/Go/src/net/http/server.go:1947 +0xbe
+panic({0x1284360?, 0x154a110?})
+        D:/Program Files/Go/src/runtime/panic.go:787 +0x132
+main.handleUploadFile({0x134f180, 0xc000124000}, 0xc000114000)
+        D:/Проекты/Go_проект/FilesLoader/cmd/handlers.go:36 +0xb4
+net/http.HandlerFunc.ServeHTTP(0x155a840?, {0x134f180?, 0xc000124000?}, 0xc000563b60?)
+        D:/Program Files/Go/src/net/http/server.go:2294 +0x29
+net/http.(*ServeMux).ServeHTTP(0xfc5ae5?, {0x134f180, 0xc000124000}, 0xc000114000)
+        D:/Program Files/Go/src/net/http/server.go:2822 +0x1c4
+net/http.serverHandler.ServeHTTP({0x134dfe0?}, {0x134f180?, 0xc000124000?}, 0x6?)
+        D:/Program Files/Go/src/net/http/server.go:3301 +0x8e
+net/http.(*conn).serve(0xc00019c000, {0x134f4f0, 0xc00001d2c0})
+        D:/Program Files/Go/src/net/http/server.go:2102 +0x625
+created by net/http.(*Server).Serve in goroutine 1
+        D:/Program Files/Go/src/net/http/server.go:3454 +0x485
+2025/10/22 22:00:42 http: panic serving 192.168.0.78:33432: runtime error: invalid memory address or nil pointer dereference
+goroutine 10 [running]:
+net/http.(*conn).serve.func1()
+        D:/Program Files/Go/src/net/http/server.go:1947 +0xbe
+panic({0x1284360?, 0x154a110?})
+        D:/Program Files/Go/src/runtime/panic.go:787 +0x132
+main.handleUploadFile({0x134f180, 0xc0001240e0}, 0xc000114140)
+        D:/Проекты/Go_проект/FilesLoader/cmd/handlers.go:36 +0xb4
+net/http.HandlerFunc.ServeHTTP(0x155a840?, {0x134f180?, 0xc0001240e0?}, 0xc000097b60?)
+        D:/Program Files/Go/src/net/http/server.go:2294 +0x29
+net/http.(*ServeMux).ServeHTTP(0xfc5ae5?, {0x134f180, 0xc0001240e0}, 0xc000114140)
+        D:/Program Files/Go/src/net/http/server.go:2822 +0x1c4
+net/http.serverHandler.ServeHTTP({0x134dfe0?}, {0x134f180?, 0xc0001240e0?}, 0x6?)
+        D:/Program Files/Go/src/net/http/server.go:3301 +0x8e
+net/http.(*conn).serve(0xc00019c2d0, {0x134f4f0, 0xc00001d2c0})
+        D:/Program Files/Go/src/net/http/server.go:2102 +0x625
+created by net/http.(*Server).Serve in goroutine 1
+        D:/Program Files/Go/src/net/http/server.go:3454 +0x485
